@@ -63,6 +63,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         $score += 20;
         $feedback[] = "✅ Contains special characters.";
     } else {
+      
         $feedback[] = "⚠️ Add special characters (!, @, #, $, ...).";
     }
 
